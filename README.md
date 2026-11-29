@@ -90,5 +90,6 @@ Color theory, glassmorphism UI, digital fashion and lo-fi aesthetics. Indie musi
 <div align="center">
 
 *Building useful things with a touch of art and precision.*
+<img src="https://i.pinimg.com/originals/d5/0d/df/d50ddfeddd09377c9f7c0576d245de65.gif">
 
 </div>
