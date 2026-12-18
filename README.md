@@ -15,13 +15,6 @@
 [LinkedIn](https://www.linkedin.com/in/alinakokhayeva/) &nbsp;·&nbsp; [Email](mailto:alinakokhayeva@gmail.com)
 
 <br />
-
-![](https://img.shields.io/badge/-%20%20%20%20%20-0F172A?style=flat-square)
-![](https://img.shields.io/badge/-%20%20%20%20%20-1E3A5F?style=flat-square)
-![](https://img.shields.io/badge/-%20%20%20%20%20-3B6B9B?style=flat-square)
-![](https://img.shields.io/badge/-%20%20%20%20%20-7FA6C9?style=flat-square)
-![](https://img.shields.io/badge/-%20%20%20%20%20-CFE2F3?style=flat-square)
-
 </div>
 
 <br />
