@@ -61,5 +61,6 @@ I spend time where web engineering, AI agents, and visual calm overlap — build
 *AZ · EN · RU*
 
 <br />
+<img src="https://i.pinimg.com/originals/7b/39/f9/7b39f9d4743befca963cfa2fc38a759f.gif">
 
 </div>
