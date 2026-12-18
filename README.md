@@ -8,7 +8,7 @@
 
 <br />
 
-*Quiet systems, blue-hour interfaces.*
+*Creative Developer, Designer, Artist.*
 
 <br />
 
